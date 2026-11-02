@@ -2,6 +2,7 @@
 
 ### 2026
 
+- Cavar, D. (2026) *Beyond Real-Valued AI: Complex-Valued Transformers for Hybrid Classical–Quantum Computing CBIRD: Complex Bidirectional Inducer for Representation Dynamics*, talk at the Computer Science Colloquium, [Luddy School](https://luddy.iu.edu/index.html), IUB, 11/06/2026, 3pm at Dorsey Auditorium, Luddy Hall 1106.
 - Cavar, D., Peter Sullivan, Shane Sparks, Sam Gray Miller, Ronit Jha, Ayomide Jeje, Yanin Charoenpornsawat​ (2026) Training Language Models and Embeddings for Hybrid Classical/Quantum Computing​. Poster presented at the [Midwest Speech and Language Days](https://nlp.cs.illinois.edu/msld.html) at the [University of Illinois in Urbana-Champaign](https://illinois.edu/).
 - Cavar, D., Naishal Nehal Shah (2026) LLM OntologyRAG - Extending a Food-Agent with a Description Logic Knowledge Representation. Poster presented at the [Midwest Speech and Language Days](https://nlp.cs.illinois.edu/msld.html) at the [University of Illinois in Urbana-Champaign](https://illinois.edu/).
 - Cavar, D., Shruthi Nagappan, Kumar Koushik Telaprolu, Amy Stafford, Maria A. Parker, Danny Valdez​ (2026) Detecting Emerging Drug Slang and Code Language in Social Media Posts​.  Poster presented at the [Midwest Speech and Language Days](https://nlp.cs.illinois.edu/msld.html) at the [University of Illinois in Urbana-Champaign](https://illinois.edu/).

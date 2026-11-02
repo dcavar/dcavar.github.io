@@ -2,11 +2,10 @@
 
 Associate Professor, [Indiana University] at Bloomington ([IU])
 
-Adjunct Professor in the [Department of Engineering](https://luddy.iu.edu/academics/units/ise.html) in the [School of Informatics, Computing, and Engineering](https://luddy.iu.edu/index.html) at [Indiana University Bloomington](https://bloomington.iu.edu/) and,
+- Adjunct Professor in the [Department of Engineering](https://luddy.iu.edu/academics/units/ise.html),
+- Adjunct Professor in the [Department of Informatics](https://luddy.iu.edu/academics/units/informatics.html) in the [School of Informatics, Computing, and Engineering](https://luddy.iu.edu/index.html) at [Indiana University Bloomington](https://bloomington.iu.edu/) and
+- Adjunct Professor in the [Department of Computer Science](https://luddy.indianapolis.iu.edu/academics/departments/cs/index.html) in the [School of Informatics, Computing, and Engineering](https://luddy.indianapolis.iu.edu/index.html) at [Indiana University Indianapolis](https://indianapolis.iu.edu/)
 
-Adjunct Professor in the [Department of Computer Science](https://luddy.indianapolis.iu.edu/academics/departments/cs/index.html) in the [School of Informatics, Computing, and Engineering](https://luddy.indianapolis.iu.edu/index.html) at [Indiana University Indianapolis](https://indianapolis.iu.edu/)
-
-Adjunct Professor in the [Department of Informatics](https://luddy.iu.edu/academics/units/informatics.html) and,
 
 - ORCID: <a id="cy-effective-orcid-url" class="underline" href="https://orcid.org/0000-0002-1262-5927" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align: top">
      <img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width: 1em; margin-inline-start: 0.5em" alt="ORCID iD icon"/> https://orcid.org/0000-0002-1262-5927</a>
