@@ -2,9 +2,11 @@
 
 Associate Professor, [Indiana University] at Bloomington ([IU])
 
-Adjunct Professor in the [Department of Informatics](https://luddy.iu.edu/academics/units/informatics.html) and,
+Adjunct Professor in the [Department of Engineering](https://luddy.iu.edu/academics/units/ise.html) in the [School of Informatics, Computing, and Engineering](https://luddy.iu.edu/index.html) at [Indiana University Bloomington](https://bloomington.iu.edu/) and,
 
-Adjunct Professor in the [Department of Intelligent Systems Engineering](https://luddy.iu.edu/academics/units/ise.html) in the [School of Informatics, Computing, and Engineering](https://luddy.iu.edu/index.html) at [Indiana University Bloomington](https://bloomington.iu.edu/)
+Adjunct Professor in the [Department of Computer Science](https://luddy.indianapolis.iu.edu/academics/departments/cs/index.html) in the [School of Informatics, Computing, and Engineering](https://luddy.indianapolis.iu.edu/index.html) at [Indiana University Indianapolis](https://indianapolis.iu.edu/)
+
+Adjunct Professor in the [Department of Informatics](https://luddy.iu.edu/academics/units/informatics.html) and,
 
 - ORCID: <a id="cy-effective-orcid-url" class="underline" href="https://orcid.org/0000-0002-1262-5927" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align: top">
      <img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width: 1em; margin-inline-start: 0.5em" alt="ORCID iD icon"/> https://orcid.org/0000-0002-1262-5927</a>
@@ -24,7 +26,6 @@ Directing the [AI &amp; NLP Lab](https://ai-science-labs.org/) and the [Quantum 
 - *Quantum Research Network (QRN) Co-chair* - [Indiana University Quantum Research Network](https://research.iu.edu/research-networks/quantum/index.html)
 
 
-
 My research is inspired by [Steve Jobs' vision from 1985](https://youtu.be/yolkEfuUaGs).
 
 
@@ -36,7 +37,8 @@ My research is inspired by [Steve Jobs' vision from 1985](https://youtu.be/yolkE
 
 
 **Adjunct/Member:**
-- Adjunct Professor in the [Department of Engineering](https://luddy.iu.edu/academics/units/ise.html) and Adjunct Professor in the [Department of Informatics](https://luddy.iu.edu/academics/units/informatics.html) in the [Luddy School of Informatics, Computing, and Engineering](https://luddy.iu.edu/)
+- Adjunct Professor in the [Department of Engineering](https://luddy.iu.edu/academics/units/ise.html) and<br/> Adjunct Professor in the [Department of Informatics](https://luddy.iu.edu/academics/units/informatics.html) in the [Luddy School of Informatics, Computing, and Engineering](https://luddy.iu.edu/) and<br/>
+Adjunct Professor in the [Department of Computer Science](https://luddy.indianapolis.iu.edu/academics/departments/cs/index.html) in the [School of Informatics, Computing, and Engineering](https://luddy.indianapolis.iu.edu/index.html) at [Indiana University Indianapolis](https://indianapolis.iu.edu/)
 - [Luddy Artificial Intelligence Center](https://ai.luddy.indiana.edu/people/core-ai-faculty.html) Core Faculty, Indiana University at Bloomington
 - [IU Quantum Science and Engineering Center](https://qsec.indiana.edu/)
 - [Data Science](https://datascience.indiana.edu/programs/residential/index.html) Faculty in the [Luddy School of Informatics, Computing, and Engineering](https://luddy.indiana.edu/)
@@ -74,6 +76,7 @@ My research is inspired by [Steve Jobs' vision from 1985](https://youtu.be/yolkE
 
 ## Events
 
+- Cavar, D. (11/06/2026) *Beyond Real-Valued AI: Complex-Valued Transformers for Hybrid Classical–Quantum Computing CBIRD: Complex Bidirectional Inducer for Representation Dynamics*, talk at the Computer Science Colloquium, [Luddy School](https://luddy.iu.edu/index.html), IUB, 3pm at Dorsey Auditorium, Luddy Hall 1106.
 - Cavar, D., Daniel Quigley, Sam Gray Miller (2026) Quantum Computing with AI Embeddings and Training of Hybrid Classical/Quantum AI Models (MLMs and LLMs). Tutorial at the [2026 IEEE 2nd International Conference on Quantum Artificial Intelligence](https://attend.ieee.org/qai-2026/) ([QAI](https://attend.ieee.org/qai-2026/)) in Nottingham, UK.
 - I organized the [Quantum AI Conference 2026](https://qnlp.ai/) at Indiana University Indianapolis in August 2026.
 - [Center for Quantum Technologies](https://www.purdue.edu/cqt/) ([CQT](https://www.purdue.edu/cqt/)) Meeting 2026 at [Notre Dame](https://www.nd.edu/) - presenting [CBIRD](https://quantum-computing-lab.org/cbird) - Hybrid Classical-Quantum Language and World Models for AI, 1st of April, 2026
