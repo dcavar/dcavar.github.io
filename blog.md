@@ -1,5 +1,6 @@
 ## Blog
 
+- [Quantum Systems in the USA and in Europe](/2026-12-01-Quantum_Systems_USA_Europe) (2026-12-01)
 - [Quantum AI 2026 Conference at IU](/2026-03-12-Quantum_AI_2026_Conference_at_IU) (2026-03-12)
 - [Material for the Advanced Machine Learning Course Part 1](/2026-03-12-Material_for_Advanced_ML_Course_1) (2026-03-12)
 - [Quantum AI and NLP 2025 Conference Indiana University](/2025-11-01-Quantum_AI_and_NLP_2025_Conference_at_IU) (2025-11-01)

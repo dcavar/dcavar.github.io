@@ -1,5 +1,5 @@
 ---
-title:	Quantum Systems in the USA and in Europe Static
+title:	Quantum Systems in the USA and in Europe
 layout:	post
 author:	Damir Cavar
 date:	2026-12-01 09:06:00 -0400
@@ -8,12 +8,15 @@ categories:	Report
 tags:	Quantum-Systems USA Europe Universities
 ---
 
-# Quantum Systems in the USA and in Europe Static
+# Quantum Systems in the USA and in Europe
 
 ## A comparison of available systems and services
 
 (C) 2026 by [Damir Cavar](https://damir.cavar.me/) with the help of [Google Gemini](https://gemini.google.com/app)
 
+This report was created on the 1st of December 2026. The data reported below is the data available in online documents at that time.
+
+There is no guarantee for absolute correctness in this report. Send your suggestions for corrections to me.
 
 <!-- inline-toc -->
 **Contents**
