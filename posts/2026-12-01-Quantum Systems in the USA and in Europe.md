@@ -18,47 +18,47 @@ tags:	Quantum-Systems USA Europe Universities
 <!-- inline-toc -->
 **Contents**
 
-- [[#A comparison of available systems and services]]
-- [[#Europe]]
-  - [[#Key Distinction in Hardware Type]]
-  - [[#Architectural Trade-offs at a Glance]]
-  - [[#Transpilation Overhead and Cloud Execution Costs]]
-    - [[#1. Transpilation Overhead by Architecture]]
-    - [[#2. Cloud Execution Costs (Verified Rates & 10,000-Shot Baseline)]]
-  - [[#Key Cost & Performance Takeaways]]
-  - [[#On-premise Acquisition Costs]]
-  - [[#Ongoing Total Cost of Ownership (TCO) Considerations]]
-  - [[#Financial Break-even over a 5-year hardware Lifecycle]]
-    - [[#1. Financial Break-Even Analysis (5-Year Lifecycle)]]
-    - [[#2. Time & Volume Realities When Does Buying Make Sense?|2. Time & Volume Realities: When Does Buying Make Sense?]]
-    - [[#3. Non-Financial Advantages Education & Research Output|3. Non-Financial Advantages: Education & Research Output]]
-      - [[#Research Output Advantages]]
-      - [[#Educational & Workforce Advantages]]
-- [[#USA]]
-  - [[#1. U.S. Vendors On-Premise Sales vs. Online Cloud Services|1. U.S. Vendors: On-Premise Sales vs. Online Cloud Services]]
-  - [[#2. Technical Specifications Comparison]]
-  - [[#3. Exact Transpilation Overhead & Cloud Execution Costs]]
-    - [[#Transpilation Overhead by Architecture]]
-    - [[#Verified Cloud Execution Costs (10,000-Shot Single-Circuit Baseline)]]
-    - [[#4. On-Premise Acquisition Costs (CapEx)]]
-    - [[#5. 5-Year Ownership ROI & Break-Even Analysis]]
-  - [[#Key Takeaways for U.S. Buyers]]
-  - [[#6. Strategic, Educational & Research Advantages in the U.S.]]
-- [[#Comparison between Europe and the USA]]
-  - [[#1. Tier 1 Entry-Level & University Lab Systems (< $3 Million CapEx)|1. Tier 1: Entry-Level & University Lab Systems (< $3 Million CapEx)]]
-  - [[#2. Tier 2 Mid-Scale Research & Regional HPC Systems ($8M – $13M CapEx)|2. Tier 2: Mid-Scale Research & Regional HPC Systems ($8M – $13M CapEx)]]
-  - [[#3. Tier 3 Flagship Enterprise & National Lab Systems ($14M – $30M+ CapEx)|3. Tier 3: Flagship Enterprise & National Lab Systems ($14M – $30M+ CapEx)]]
-  - [[#Strategic Summary U.S. vs. Europe|Strategic Summary: U.S. vs. Europe]]
-- [[#Comparison between European and USA Universities]]
-  - [[#1. European Universities Hosting On-Premise Quantum Computers]]
-  - [[#2. U.S. Universities Hosting On-Premise Quantum Computers]]
-  - [[#3. Europe vs. USA Key Structural Differences|3. Europe vs. USA: Key Structural Differences]]
-- [[#Specific curriculum and degree structures at these universities]]
-  - [[#1. Curriculum & Degree Structures at Hardware-Hosting Universities]]
-  - [[#2. How Non-Hosting Universities Gain Dedicated Access Regional Consortia|2. How Non-Hosting Universities Gain Dedicated Access: Regional Consortia]]
-  - [[#United States Regional Innovation Engines & State Coalitions|United States: Regional Innovation Engines & State Coalitions]]
-  - [[#Europe Centralized Supercomputing Federation|Europe: Centralized Supercomputing Federation]]
-  - [[#3. Consortia Comparison U.S. vs. Europe|3. Consortia Comparison: U.S. vs. Europe]]
+- [A comparison of available systems and services](#a-comparison-of-available-systems-and-services)
+- [Europe](#europe)
+  - [Key Distinction in Hardware Type](#key-distinction-in-hardware-type)
+  - [Architectural Trade-offs at a Glance](#architectural-trade-offs-at-a-glance)
+  - [Transpilation Overhead and Cloud Execution Costs](#transpilation-overhead-and-cloud-execution-costs)
+    - [1. Transpilation Overhead by Architecture](#1-transpilation-overhead-by-architecture)
+    - [2. Cloud Execution Costs (Verified Rates & 10,000-Shot Baseline)](#2-cloud-execution-costs-verified-rates--10000-shot-baseline)
+  - [Key Cost & Performance Takeaways](#key-cost--performance-takeaways)
+  - [On-premise Acquisition Costs](#on-premise-acquisition-costs)
+  - [Ongoing Total Cost of Ownership (TCO) Considerations](#ongoing-total-cost-of-ownership-tco-considerations)
+  - [Financial Break-even over a 5-year hardware Lifecycle](#financial-break-even-over-a-5-year-hardware-lifecycle)
+    - [1. Financial Break-Even Analysis (5-Year Lifecycle)](#1-financial-break-even-analysis-5-year-lifecycle)
+    - [2. Time & Volume Realities: When Does Buying Make Sense?](#2-time--volume-realities-when-does-buying-make-sense)
+    - [3. Non-Financial Advantages: Education & Research Output](#3-non-financial-advantages-education--research-output)
+      - [Research Output Advantages](#research-output-advantages)
+      - [Educational & Workforce Advantages](#educational--workforce-advantages)
+- [USA](#usa)
+  - [1. U.S. Vendors: On-Premise Sales vs. Online Cloud Services](#1-us-vendors-on-premise-sales-vs-online-cloud-services)
+  - [2. Technical Specifications Comparison](#2-technical-specifications-comparison)
+  - [3. Exact Transpilation Overhead & Cloud Execution Costs](#3-exact-transpilation-overhead--cloud-execution-costs)
+    - [Transpilation Overhead by Architecture](#transpilation-overhead-by-architecture)
+    - [Verified Cloud Execution Costs (10,000-Shot Single-Circuit Baseline)](#verified-cloud-execution-costs-10000-shot-single-circuit-baseline)
+    - [4. On-Premise Acquisition Costs (CapEx)](#4-on-premise-acquisition-costs-capex)
+    - [5. 5-Year Ownership ROI & Break-Even Analysis](#5-5-year-ownership-roi--break-even-analysis)
+  - [Key Takeaways for U.S. Buyers](#key-takeaways-for-us-buyers)
+  - [6. Strategic, Educational & Research Advantages in the U.S.](#6-strategic-educational--research-advantages-in-the-us)
+- [Comparison between Europe and the USA](#comparison-between-europe-and-the-usa)
+  - [1. Tier 1: Entry-Level & University Lab Systems (< $3 Million CapEx)](#1-tier-1-entry-level--university-lab-systems--3-million-capex)
+  - [2. Tier 2: Mid-Scale Research & Regional HPC Systems ($8M – $13M CapEx)](#2-tier-2-mid-scale-research--regional-hpc-systems-8m--13m-capex)
+  - [3. Tier 3: Flagship Enterprise & National Lab Systems ($14M – $30M+ CapEx)](#3-tier-3-flagship-enterprise--national-lab-systems-14m--30m-capex)
+  - [Strategic Summary: U.S. vs. Europe](#strategic-summary-us-vs-europe)
+- [Comparison between European and USA Universities](#comparison-between-european-and-usa-universities)
+  - [1. European Universities Hosting On-Premise Quantum Computers](#1-european-universities-hosting-on-premise-quantum-computers)
+  - [2. U.S. Universities Hosting On-Premise Quantum Computers](#2-us-universities-hosting-on-premise-quantum-computers)
+  - [3. Europe vs. USA: Key Structural Differences](#3-europe-vs-usa-key-structural-differences)
+- [Specific curriculum and degree structures at these universities](#specific-curriculum-and-degree-structures-at-these-universities)
+  - [1. Curriculum & Degree Structures at Hardware-Hosting Universities](#1-curriculum--degree-structures-at-hardware-hosting-universities)
+  - [2. How Non-Hosting Universities Gain Dedicated Access: Regional Consortia](#2-how-non-hosting-universities-gain-dedicated-access-regional-consortia)
+  - [United States: Regional Innovation Engines & State Coalitions](#united-states-regional-innovation-engines--state-coalitions)
+  - [Europe: Centralized Supercomputing Federation](#europe-centralized-supercomputing-federation)
+  - [3. Consortia Comparison: U.S. vs. Europe](#3-consortia-comparison-us-vs-europe)
 <!-- /inline-toc -->
 
 
