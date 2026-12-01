@@ -190,7 +190,7 @@ The calculations below compare **5-Year Total Cost of Ownership (TCO)**—calcul
 
 _(Note: **QuiX Quantum Carina** is excluded from the break-even table because its cloud service uses custom pilot subscriptions rather than a public per-shot rate, though its lower entry hardware price—starting at €240k for Alquor processors—lowers the CapEx threshold significantly.)_
 
-![[5-year_ownership_break_even.png]]
+![Five-year ownership break-even analysis](/assets/img/5-year_ownership_break_even.png)
 
 #### 2. Time & Volume Realities: When Does Buying Make Sense?
 
