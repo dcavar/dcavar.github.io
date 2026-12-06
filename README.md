@@ -156,6 +156,8 @@ Adjunct Professor in the [Department of Computer Science](https://luddy.indianap
 
 **Labs I direct:**
 
+*Althought I am not teaching any official class during Spring 2027, the labs will continue to meet!*
+
 - **[AI &amp; NLP Lab](https://ai-science-labs.org/)** - research lab: see public calendar for location and meeting times (contact me, if you would like to join the lab)
 - **[Quantum AI Lab](https://quantum-computing-lab.org/)** - Quantum Computing and Algorithms ([GitHub Project Q](https://github.com/dcavar/q)).
 
@@ -166,6 +168,11 @@ Adjunct Professor in the [Department of Computer Science](https://luddy.indianap
 
 
 **[Teaching](/teaching):**
+
+**[Spring 2027](/teaching)**
+
+During Spring 2027, only the [AI Lab](https://ai-science-labs.org/) and the [Quantum AI Lab](https://quantum-computing-lab.org/) will meet weekly. I do not teach any classes during Spring 2027!
+
 
 **[Fall 2026](/teaching)**
 

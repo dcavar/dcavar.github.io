@@ -1,5 +1,10 @@
 ## Teaching
 
+**Spring 2027**
+
+- No classes during Spring 2027! Only the [AI Lab](https://ai-science-labs.org/) and the [Quantum AI Lab](https://quantum-computing-lab.org/) are meeting weekly during Spring 2027.
+
+
 **Fall 2026**
 
 - [CSCI-B 659 Topics in Artificial Intelligence](/l675/) / [LING-L 675 Advanced Machine Learning Techniques](/l675/)
