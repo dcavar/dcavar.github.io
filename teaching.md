@@ -13,7 +13,7 @@
 
 **Labs I direct**
 
-- [AI &amp; NLP Lab](https://ai-science-labs.org/) - Drug discovery, neuro-symbolic modeling, AI for Science (Fridays 4 PM, Luddy 0002)
+- [AI Lab](https://ai-science-labs.org/) - Drug discovery, neuro-symbolic modeling, AI for Science (Fridays 4 PM, Luddy 0002)
 - [Quantum AI Lab](https://quantum-computing-lab.org/) - hybrid classical-quantum computing, AI for Quantum and Quantum Computing for AI (Thursdays 5 PM, Luddy 0002)
 
 

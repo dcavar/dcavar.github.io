@@ -1,6 +1,6 @@
 ## Research
 
-See the activities in the two labs I direct, the [AI &amp; NLP Lab](http://ai-science-labs.org/) and the [Quantum AI Lab](https://quantum-computing-lab.org/), for more details.
+See the activities in the two labs I direct, the [AI Lab](http://ai-science-labs.org/) and the [Quantum AI Lab](https://quantum-computing-lab.org/), for more details.
 
 
 ### Research Area
@@ -18,7 +18,7 @@ See:
 
 #### Knowledge Graph Extraction, AIs, KnowledgeRAGs, and OntologyRAGs
 
-- More on my [AI &amp; NLP Lab](https://ai-science-labs.org/) pages
+- More on my [AI Lab](https://ai-science-labs.org/) pages
 
 With applications to Public Health, Medical Applications, National Security, Legal, Education:
 
