@@ -17,7 +17,8 @@ Directing the [AI Lab](https://ai-science-labs.org/) and the [Quantum AI Lab](ht
 - **communication:** [Signal](https://www.signal.org/), [Element](https://element.io/), [LinkedIn](https://www.linkedin.com/in/damircavar/), Call sign KD9POS
 - **code:** [GitHub](https://github.com/dcavar)
 - **publications:** [ACL Anthology](https://aclanthology.org/people/d/damir-cavar/), [Google Scholar](https://scholar.google.com/citations?hl=en&user=6b8TO4cAAAAJ&view_op=list_works&sortby=pubdate), [AI Lab](https://ai-science-labs.org/publications/), local: [publications](/pubs) and [talks](/talks)
-- **office hours:** During Spring 2027 you can only meet me at the [AI Lab](https://ai-science-labs.org/) or the [Quantum AI Lab](https://quantum-computing-lab.org/) meetings (or by appointment). I am on a leave of absence during Spring 2027.
+- **office hours:** During Spring 2027 I'll be only available at the [AI Lab](https://ai-science-labs.org/) or the [Quantum AI Lab](https://quantum-computing-lab.org/) meetings (or by appointment). I am on a leave of absence during Spring 2027.
+
 
 2026:
 
