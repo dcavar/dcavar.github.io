@@ -14,7 +14,7 @@ Directing the [AI Lab](https://ai-science-labs.org/) and the [Quantum AI Lab](ht
 
 - **phone:** +1 (812) 856-5094 (or via [Signal](https://www.signal.org/), Teams, Zoom)
 - **email:** *dcavar* at the domain where we all are, here at IU (*iu.edu*) ([OpenPGP key](DamirCavar.asc))
-- **communication:** [Signal](https://www.signal.org/), [Element](https://element.io/), [LinkedIn](https://www.linkedin.com/in/damircavar/), Call sign KD9POS
+- **communication:** [Signal](https://www.signal.org/), [LinkedIn](https://www.linkedin.com/in/damircavar/), Call sign KD9POS
 - **code:** [GitHub](https://github.com/dcavar)
 - **publications:** [ACL Anthology](https://aclanthology.org/people/d/damir-cavar/), [Google Scholar](https://scholar.google.com/citations?hl=en&user=6b8TO4cAAAAJ&view_op=list_works&sortby=pubdate), [AI Lab](https://ai-science-labs.org/publications/), local: [publications](/pubs) and [talks](/talks)
 - **office hours:** During Spring 2027 I'll be only available at the [AI Lab](https://ai-science-labs.org/) or the [Quantum AI Lab](https://quantum-computing-lab.org/) meetings (or by appointment). I am on a leave of absence during Spring 2027.
@@ -27,7 +27,6 @@ Directing the [AI Lab](https://ai-science-labs.org/) and the [Quantum AI Lab](ht
 
 
 My research was inspired by [Steve Jobs' vision from 1985](https://youtu.be/yolkEfuUaGs).
-
 
 
 
@@ -87,8 +86,6 @@ Adjunct Professor in the [Department of Computer Science](https://luddy.indianap
 - [QED-C Discussion and Panel on the Future of Quantum and AI](https://sri.zoomgov.com/webinar/register/9717374933023/WN_7AME7O63SZ6EhYan91HoRg#/registration) (March 12th, 2025) ([LinkedIn post](https://www.linkedin.com/posts/qedc_last-call-to-join-us-on-wednesday-march-activity-7304954073571549184-YCZe?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAv4XMUBX2S08vo53W0sGUSFpw814QpqqBs)) with [Cierra Choucair](https://www.linkedin.com/in/cierra-lunde/), [Alain Chancé](https://www.linkedin.com/in/alainchance/), [Damir Cavar](https://damir.cavar.me/), [Bob Coecke](https://www.linkedin.com/in/bob-coecke-9389627/), [Taha Selim](https://www.linkedin.com/in/tiselim/) (the recording is available on the [QED-C YouTube channel](https://youtu.be/5yBo3Jb71so?feature=shared))
 
 
-
-
 ### Most Recent
 
 **Projects:**
@@ -117,7 +114,6 @@ Adjunct Professor in the [Department of Computer Science](https://luddy.indianap
 - [Quantum AI Conference 2026](https://qnlp.ai/) (website currently being updated) will be August 14th–16th on the IUI campus in Indianapolis! Stay tuned for updates!
 
 
-
 ## Links
 
 **Labs I direct:**
@@ -130,7 +126,7 @@ Adjunct Professor in the [Department of Computer Science](https://luddy.indianap
 
 **Code, data, and projects:**
 - [GitHub repos](https://github.com/dcavar), [GitLab repos](https://gitlab.com/dcavar), [Bitbucket repos](https://bitbucket.org/dcavar/),
-      [Kaggle](https://kaggle.com/dcavar/), and former GORILLA was taken down by The LINGUIST List.
+      [Kaggle](https://kaggle.com/dcavar/).
 
 
 **[Teaching](/teaching):**
@@ -145,7 +141,6 @@ During Spring 2027, only the [AI Lab](https://ai-science-labs.org/) and the [Qua
 - [CSCI-B 659 Topics in Artificial Intelligence](/l675/) / [LING-L 675 Advanced Machine Learning Techniques](/l675/)
 - [CSCI-B 659](/l665/) *[Topics in Artificial Intelligence](/l665)* / [LING-L 665](/l665/) *[Applying Machine Learning Techniques in Computational Linguistics](/l665/)*
 - [CSCI-B 659 Topics in Artificial Intelligence](/l645/) / [LING-L 645 Advanced Natural Language Processing](/l645/)
-
 
 
 
