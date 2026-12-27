@@ -79,10 +79,11 @@ Adjunct Professor in the [Department of Computer Science](https://luddy.indianap
 
 ## Events
 
+- Co-organizer of the [IEEE Quantum AI 2027](https://attend.ieee.org/qai-2027/) ([IEEE QAI 2027](https://attend.ieee.org/qai-2027/)) conference in Oslo, Norway.
 - Participation at the [NSF LEVEL UP AI](https://cra.org/level-up-ai/) workshop in Phoenix, AZ.
 - Presentation on "Optimizing Data Structures for Hybrid Classical and Quantum Computing for AI and NLP" and discussion at the [iQafé event on December 18th, 2025](https://www.linkedin.com/posts/iqafe_1800-2100-cet-1900-2200-eet-activity-7406607073603567616-m_ot).
 - Me and Danny Valdez are giving a talk at the [IU Indianapolis Artificial Intelligence &amp; Informatics Consortium (AI2) Events](https://events.iu.edu/ai2-consortium/event/2072564-ai2-consortium-symposium) on the 22nd of October 2025, "Toward dynamic surveillance of drug communication on social media: From descriptive insights to predictive modeling with AI architectures," on analyzing social media data using AI Agentive Models, Knowledge Graphs, Large Language Models, Ontologies, and how to expand existing resources from the [National Institute on Drug Abuse](https://nida.nih.gov/) ([NIDA](https://nida.nih.gov/)) [Drugs dictionary](https://nida.nih.gov/research-topics/drugs-a-to-z) with new street terminology and insights generated from drug abuse posts on social media. Topics: AI, NLP, Reasoning in Medical Research Applications
-- I was organizing the [Quantum AI Conference 2025](https://qnlp.ai/) at Indiana University in August 2025.
+- I was organizing the [Quantum AI Conference 2026](https://qnlp.ai/) (and the [Quantum AI Conference 2025](https://qnlp.ai/2025/) as well) at Indiana University.
 
 
 ## Activities
