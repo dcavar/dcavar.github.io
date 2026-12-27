@@ -3,6 +3,8 @@ title:  Jupyter Notebooks for NLP, AI, and Computational Linguistics
 layout: post
 author: Damir Cavar
 date:   2019-09-26 09:10:00 -0400
+description: "Collection of Python 3 Jupyter Notebooks for Natural Language Processing, AI, and Computational Linguistics covering Naive Bayes, Flair, HMM, SVM, NLTK, and Linear Algebra."
+keywords: "Jupyter Notebooks, Python, Natural Language Processing, NLP, AI, Computational Linguistics, Flair, NLTK, HMM, SVM, Linear Algebra"
 permalink: 2019-09-26-Jupyter_Notebooks_for_NLP_AI_and_Computational_Linguistics
 categories: Teaching
 tags: NLP AI Natural-Language-Processing Python Computational-Linguistics HMM SVM NLTK 

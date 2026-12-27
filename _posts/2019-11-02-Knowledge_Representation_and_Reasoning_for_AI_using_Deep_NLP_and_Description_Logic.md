@@ -3,6 +3,8 @@ title:  Talk 11/02/2019 - On Knowledge Representations and Reasoning for AI usin
 layout: post
 author: Damir Cavar
 date:   2019-11-02 09:10:00 -0400
+description: "Talk at the Indiana University Informatics Doctoral Research Forum on mapping text to Knowledge Graphs and linking entities to YAGO, DBpedia, ConceptNet, and OWL using Deep NLP and Description Logic."
+keywords: "Knowledge Representation, Knowledge Graphs, Description Logic, OWL, Deep NLP, AI, Reasoning, YAGO, DBpedia, ConceptNet, Wolfram Language, Indiana University"
 permalink: 2019-11-02-Knowledge_Representation_and_Reasoning_for_AI_using_Deep_NLP_and_Description_Logic
 categories: Talk
 tags: NLP AI Natural-Language-Processing Knowledge-Graph Computational-Linguistics Description-Logic OWL YAGO DBpedia ConceptNet Wolfram-Language 

@@ -3,6 +3,8 @@ layout: post
 title:  "Compiling Foma on Windows with Cygwin"
 author: Damir Cavar
 date:   2016-07-17 18:25:00 -0400
+description: "Step-by-step instructions for compiling the Foma finite-state toolkit with static and dynamic libraries on Windows with Cygwin, Ubuntu, Fedora, and macOS."
+keywords: "Foma, Finite State Transducer, WFST, Cygwin, Windows, Ubuntu, Fedora, Natural Language Processing, FLE, LFG"
 permalink: compiling-foma-on-windows-with-cygwin
 categories: software
 tags: Foma "Natural Language Processing" "Machine Learning" ML NLTK FLE LFG WFST Corpora

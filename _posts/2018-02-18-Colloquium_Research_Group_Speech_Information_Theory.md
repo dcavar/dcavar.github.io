@@ -3,6 +3,8 @@ title:  Colloquium and Research Group Meeting working on Speech Signal Processin
 layout: post
 author: Damir Cavar
 date:   2018-02-18 10:05:00 -0400
+description: "Research and reading group on prosodic and supra-segmental speech signal processing, vocal pitch (F0), information theory, pragmatics, semantics, and Deep Learning."
+keywords: "Speech Signal Processing, Prosody, F0, Information Theory, Pragmatics, Semantics, Deep Learning, Python, GPU, HPC"
 permalink: colloquium_research_group_meeting_speech_prosody_information_theory_deep_learning
 categories: Research
 tags: Deep-Learning GPU HPC Speech Prosody Information-Theory

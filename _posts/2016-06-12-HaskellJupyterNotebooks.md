@@ -3,6 +3,8 @@ layout: post
 title:  "Haskell"
 author: Damir Cavar
 date:   2016-06-12 05:22:10 -0400
+description: "Collection of iHaskell and Jupyter tutorial notebooks accompanying courses in Computational Linguistics, Natural Language Processing, AI, and Machine Learning."
+keywords: "Haskell, iHaskell, Jupyter Notebooks, Kronos Haskell, Computational Linguistics, Natural Language Processing, Machine Learning, AI"
 permalink: iHaskell_Notebooks
 categories: software
 tags: Haskell iHaskell Jupyter "Kronos Haskell" "Natural Language Processing" "Machine Learning"

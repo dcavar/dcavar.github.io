@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Research - Damir Cavar"
+date: 2026-12-07
+author: Damir Cavar
+description: "Research areas, funded grants, competitions, and projects led by Damir Cavar in Quantum AI, hybrid classical-quantum computing, Knowledge Graphs, OntologyRAGs, and NLP."
+keywords: "Damir Cavar, Research, Quantum AI, QNLP, CBIRD, NLQK, Knowledge Graphs, OntologyRAG, KnowledgeRAG, Large Language Models, NSF, NIH, Indiana University"
+---
+
 ## Research
 
 See the activities in the two labs I direct, the [AI Lab](http://ai-science-labs.org/) and the [Quantum AI Lab](https://quantum-computing-lab.org/), for more details.

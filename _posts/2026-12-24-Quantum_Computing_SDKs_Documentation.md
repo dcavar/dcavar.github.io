@@ -3,6 +3,8 @@ title:	Quantum Computing SDKs Documentation
 layout:	post
 author:	Damir Cavar
 date:	2026-12-24 09:00:00 -0400
+description: "Overview and decision guide for Quantum Computing SDKs, libraries, simulators, and cloud platforms including Qiskit, Cirq, PennyLane, CUDA-Q, TKET, Braket, and lambeq."
+keywords: "Quantum Computing, Quantum SDK, Qiskit, Cirq, PennyLane, CUDA-Q, Amazon Braket, TKET, Bloqade, Pulser, lambeq, Quantum Software, Quantum AI"
 permalink:	2026-12-24-Quantum_Computing_SDKs_Documentation
 categories:	Code
 tags:	Quantum-Computing SDK Quantum-Software Quantum-AI Qiskit Cirq PennyLane CUDA-Q

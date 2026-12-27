@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Teaching - Damir Cavar"
+date: 2026-12-07
+author: Damir Cavar
+description: "University courses, graduate seminars, summer schools, and research labs taught and directed by Damir Cavar at Indiana University and international venues."
+keywords: "Damir Cavar, Teaching, Courses, Indiana University, Natural Language Processing, Machine Learning, Artificial Intelligence, Knowledge Graphs, ESSLLI, Computational Linguistics"
+---
+
 ## Teaching
 
 **Spring 2027**

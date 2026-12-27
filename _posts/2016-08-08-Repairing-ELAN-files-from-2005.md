@@ -3,6 +3,8 @@ layout: post
 title:  "Repairing ELAN annotation files from before 2005 for use with ELAN 4.9.4 or newer"
 author: Damir Cavar
 date:   2016-08-08 16:43:32 -0400
+description: "How to diagnose and repair legacy pre-2005 ELAN Annotation Files (EAF XML) so they load properly in ELAN 4.9.4 and newer versions."
+keywords: "ELAN, EAF, XML, Language Documentation, Speech Corpora, Linguistic Annotation, Python, Bash"
 permalink: repairing-elan-annotation-files-from-before-2005-for-use-with-elan-4-9-4-or-newer
 categories: software
 tags: Corpora Documentation Language ELAN Python Bash EAF

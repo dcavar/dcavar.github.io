@@ -3,6 +3,8 @@ layout: post
 title:  "Compiling OpenFST on Windows 10 using Cygwin"
 author: Damir Cavar
 date:   2016-07-17 19:42:00 -0400
+description: "Guide to configuring and compiling the OpenFST weighted finite-state transducer library and tools on Windows 10 using Cygwin and GCC."
+keywords: "OpenFST, Weighted Finite State Transducer, WFST, Finite State, C++, Cygwin, Windows 10, Natural Language Processing, Machine Learning"
 permalink: compiling-openfst-on-windows-10-using-cygwin
 categories: software
 tags: OpenFST "Natural Language Processing" "Machine Learning" ML NLTK WFST C++ "Finite State" Cygwin Windows

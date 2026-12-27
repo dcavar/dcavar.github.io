@@ -3,6 +3,8 @@ title:  Colloquium and Research Group Meeting working on Deep Linguistics and De
 layout: post
 author: Damir Cavar
 date:   2018-02-07 10:05:00 -0400
+description: "Spring 2018 Indiana University research group meetings on probabilistic unification with PDAGs, LFG/HPSG, OWL reasoning, CUDA linear algebra, and Deep Learning."
+keywords: "Deep Linguistics, Deep Learning, Probabilistic Unification, PDAG, LFG, HPSG, OWL, Description Logic, CUDA, GPU, C++, Go"
 permalink: colloquium_research_group_meeting_deep_linguistics_deep_learning
 categories: Research
 tags: LFG HPSG Probabilistic Unification Deep-Learning GPU HPC C++ Go

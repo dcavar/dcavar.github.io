@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Software and Code - Damir Cavar"
+date: 2026-08-24
+author: Damir Cavar
+description: "Open-source software, code repositories, and tutorials by Damir Cavar, including NLQK, Python and Rust notebooks, JSON-NLP, and the Hoosier Ellipsis Corpus."
+keywords: "Software, Code, Open Source, NLQK, Quantum AI, Quantum NLP, Python, Rust, JSON-NLP, Hoosier Ellipsis Corpus, Charty, LID, ELAN2split, Damir Cavar"
+---
+
 ## Software and Code
 
 ### Quantum AI Code and Data

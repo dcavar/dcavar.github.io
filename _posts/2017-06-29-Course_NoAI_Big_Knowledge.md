@@ -3,6 +3,8 @@ title:  CSCI-B 659 and LING-715 Semantic Natural Language Processing, NoAI, and 
 layout: post
 author: Damir Cavar
 date:   2017-06-29 20:14:10 -0400
+description: "Announcement for the Fall 2017 graduate seminar CSCI-B 659 / LING-L 715 on Semantic Natural Language Processing, Knowledge Graphs, OWL, and spoken language interfaces."
+keywords: "CSCI-B 659, LING-L 715, Semantic NLP, Big Knowledge, NoAI, Knowledge Graphs, OWL, Graph-DB, Deep Parsing, LFG, Alexa, Google Assistant"
 permalink: Semantic_NLP_NoAI_Big_Knowledge
 categories: software, course, AI, spoken language interface, knowledge graph
 tags: Graph-DB Alexa "Google Assistant" OWL NLP LFG "Dependency Parser" "Lexical-functional Grammar" textmining "deep parsing" "knowledge graphs"

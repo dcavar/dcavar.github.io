@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Presentations and Talks - Damir Cavar"
+date: 2026-12-07
+author: Damir Cavar
+description: "Keynotes, invited lectures, colloquium talks, webinars, and conference presentations by Damir Cavar on Quantum AI, CBIRD, Natural Language Processing, and Knowledge Graphs."
+keywords: "Damir Cavar, Talks, Presentations, Keynotes, Lectures, Quantum AI, CBIRD, Natural Language Processing, Knowledge Graphs, Agentic AI, Indiana University"
+---
+
 ## Presentations / Talks
 
 ### 2026

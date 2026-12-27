@@ -3,6 +3,8 @@ title:  Java JNI to C++ Wrapper for Foma for Natural Language Processing and Mor
 layout: post
 author: Damir Cavar
 date:   2018-08-03 09:17:00 -0400
+description: "Release of fomaJNI, a Java JNI and C++ wrapper for Foma and XFST finite-state transducers for morphological analysis and Natural Language Processing."
+keywords: "Java, JNI, C++, Foma, XFST, Finite State Transducer, Morphology, Morphological Analysis, Natural Language Processing, FLE, LFG"
 permalink: 2018-08-03-Java_JNI_CPP_Foma_Wrapper_4_NLP_Morphology
 categories: Research
 tags: Java JNI C++ Machine-Learning Finite-State-Transducer Morphology Foma XFST Lexc Natural-Language-Processing

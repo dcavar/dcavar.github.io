@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Publications - Damir Cavar"
+date: 2026-08-31
+author: Damir Cavar
+description: "Books, journal articles, conference papers, and posters authored by Damir Cavar in Quantum AI, Natural Language Processing, Knowledge Graphs, and Computational Linguistics."
+keywords: "Damir Cavar, Publications, Papers, Books, Quantum AI, Quantum NLP, Natural Language Processing, Knowledge Graphs, Computational Linguistics, Machine Learning"
+---
+
 ## Publications
 
 [BibTeX file](/Pubs/dcavar.bib) (not up to date!)

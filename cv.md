@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Curriculum Vitae - Damir Cavar"
+date: 2026-12-07
+author: Damir Cavar
+description: "Curriculum Vitae of Damir Cavar, detailing academic positions, leadership roles, certifications, advisory boards, and professional affiliations."
+keywords: "Damir Cavar, Curriculum Vitae, CV, Indiana University, Artificial Intelligence, Computational Linguistics, Quantum AI Lab, AI Lab, Semiring"
+---
+
 ## Curriculum Vitae
 
 January 2026

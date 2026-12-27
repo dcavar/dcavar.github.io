@@ -3,6 +3,8 @@ layout: post
 title:  "Compiling Thrax on Linux, Mac OSX, and Windows with Cygwin"
 author: Damir Cavar
 date:   2016-07-17 14:34:10 -0400
+description: "Instructions for configuring and compiling the Google Research Thrax finite-state grammar compiler with OpenFST on Linux, macOS, and Windows with Cygwin."
+keywords: "Thrax, OpenFST, Finite State Grammar Compiler, C++, Computational Linguistics, Natural Language Processing, Linux, macOS, Cygwin, Windows"
 permalink: compiling-thrax-on-linux-mac-osx-and-windows-with-cygwin
 categories: software
 tags: C++ CL "Finite State" Language NLP Windows	Cygwin OpenFST Thrax

@@ -3,6 +3,8 @@ layout: post
 title:  "On Ubuntu/Debian/... tools for linguists"
 author: Damir Cavar
 date:   2016-08-14 13:48:10 -0400
+description: "Overview of standard Ubuntu and Debian packages for linguists and NLP researchers, including finite-state transducer toolkits like HFST, SFST, Foma, and Ragel."
+keywords: "Ubuntu, Debian, Linux, Linguistics Tools, Natural Language Processing, Finite State Transducers, HFST, SFST, Foma, Ragel, Corpora, Speech"
 permalink: on-ubuntudebian-tools-for-linguists
 categories: software
 tags: Corpora NLP Speech Debian Ubuntu "Natural Language Processing" "Machine Learning" ML NLTK FLE WFST

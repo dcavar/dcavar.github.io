@@ -3,6 +3,8 @@ title:	Midwest AI Day 2021 at the WestGate Academy
 layout:	post
 author:	Damir Cavar
 date:	2021-07-20 08:47:00 -0400
+description: "Announcement for Midwest AI Day 2021 at WestGate Academy in Odon, Indiana, featuring panels on AI, Computer Vision, and NLP across defense, healthcare, cybersecurity, and education."
+keywords: "Midwest AI Day, WestGate Academy, Artificial Intelligence, NLP, Computer Vision, Cybersecurity, Defense, Healthcare, Indiana University, Purdue, Notre Dame, NSWC Crane"
 permalink:	2021-07-20-Midwest_AI_Day_2021_at_the_WestGate_Academy
 categories:	Tutorial
 tags:	NLP AI Natural-Language-Processing Cybersecurity Defense Computational-Linguistics Health Education Midwest Indiana Purdue IU Notre-Dame NSWC_Crane IN3 NSIN DEF

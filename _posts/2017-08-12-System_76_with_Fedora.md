@@ -3,6 +3,8 @@ title:  System 76 Lemur with Fedora 26 KDE Spin
 layout: post
 author: Damir Cavar
 date:   2017-08-12 08:21:00 -0400
+description: "Installation notes and procedure for setting up Fedora 26 KDE Spin with Plasma Desktop on a System76 Lemur laptop."
+keywords: "System76, Lemur, Fedora 26, KDE Plasma, Linux, Laptop, Installation Guide"
 permalink: System_76_with_Fedora
 categories: System76, Lemur, laptop, Fedora, KDE, Linux
 tags: System76 Fedora KDE

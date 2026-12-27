@@ -3,6 +3,8 @@ title:	Quantum Systems in the USA and in Europe
 layout:	post
 author:	Damir Cavar
 date:	2026-12-01 09:06:00 -0400
+description: "Comparative report on commercial quantum computing hardware, cloud execution costs, transpilation overhead, on-premise TCO, 5-year break-even ROI, and university deployments in the USA and Europe."
+keywords: "Quantum Computing, Quantum Hardware, USA, Europe, IQM, AQT, PASQAL, QuiX, IBM Quantum, Rigetti, IonQ, Quantinuum, QuEra, Cloud Pricing, On-Premise TCO, Universities"
 permalink:	2026-12-01-Quantum_Systems_USA_Europe
 categories:	Report
 tags:	Quantum-Systems USA Europe Universities

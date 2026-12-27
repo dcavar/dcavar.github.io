@@ -3,6 +3,8 @@ title:  Colloquium, Research, and Reading Group Meetings Quantum Algorithms for 
 layout: post
 author: Damir Cavar
 date:   2018-05-14 23:17:00 -0400
+description: "Summer 2018 research and reading group exploring Quantum Algorithms for Natural Language Processing, Linear Algebra, Knowledge Graphs, Deep Learning, and speech prosody."
+keywords: "Quantum Algorithms, Quantum Computing, Quantum Machine Learning, Natural Language Processing, Linear Algebra, Knowledge Graphs, Deep Learning, Speech Prosody"
 permalink: colloquium_research_group_meeting_quantum_algorithms_4_nlp
 categories: Research
 tags: Deep-Learning Quantum-Machine-Learning GPU HPC Speech Prosody Information-Theory Quantum-Computing Quantum-Algorithm Natural-Language-Processing

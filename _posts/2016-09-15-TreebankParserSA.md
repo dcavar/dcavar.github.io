@@ -3,6 +3,8 @@ layout: post
 title:  "TreebankParser SA"
 author: Damir Cavar
 date:   2016-09-15 15:10:00 -0400
+description: "Release of TreebankParser SA, a standalone C++ tool from the Free Linguistic Environment (FLE) project for extracting PCFG rules and probabilities from treebanks."
+keywords: "TreebankParser, FLE, Free Linguistic Environment, PCFG, Treebank, Context-Free Grammar, WFST, C++, Natural Language Processing, Corpora"
 permalink: treebankparser-sa
 categories: software
 tags: C++ PCFG Treebank "Natural Language Processing" "Machine Learning" ML NLTK FLE LFG WFST, Corpora

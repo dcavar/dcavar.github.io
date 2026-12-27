@@ -3,6 +3,8 @@ title:  Deep and Broad NLP for Big Data and Knowledge Graph Generation
 layout: post
 author: Damir Cavar
 date:   2019-03-19 09:10:00 -0400
+description: "Talk at Indiana University Luddy Hall presenting a scalable RESTful microservice API, JSON-NLP standard, and broad/deep NLP architecture for Knowledge Graph generation."
+keywords: "NLP, JSON-NLP, Knowledge Graphs, Big Data, RESTful Microservice, Natural Language Processing, Indiana University"
 permalink: 2019-03-19-Talk_Deep_and_Broad_NLP_for_Big_Data_and_Knowledge_Graph_Generation
 categories: Research
 tags: NLP Knowledge-Graph Natural-Language-Processing JSON-NLP Big-Data RESTful Microservice

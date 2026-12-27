@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Damir Cavar - AI, NLP, and Quantum Computing"
+date: 2026-12-27
+author: Damir Cavar
+description: "Homepage of Damir Cavar, Associate Professor at Indiana University Bloomington, directing the AI Lab and Quantum AI Lab."
+keywords: "Damir Cavar, Artificial Intelligence, AI, Natural Language Processing, NLP, Quantum Computing, Quantum AI, Hybrid Classical-Quantum Computing, CBIRD, NLQK, Knowledge Graphs, Indiana University"
+---
+
 ## Contact
 
 Associate Professor, [Indiana University] at Bloomington ([IU])
@@ -118,7 +127,7 @@ Adjunct Professor in the [Department of Computer Science](https://luddy.indianap
 
 **Labs I direct:**
 
-*Althought I am not teaching any official class during Spring 2027, the labs will continue to meet!*
+*I am on a leave of absence during Spring 2027. Althought I am not teaching any official classes, the labs will continue to meet during Spring 2027!*
 
 - **[AI Lab](https://ai-science-labs.org/)** - research lab: see public calendar for location and meeting times (contact me, if you would like to join the lab)
 - **[Quantum AI Lab](https://quantum-computing-lab.org/)** - Quantum Computing and Algorithms ([GitHub Project Q](https://github.com/dcavar/q)).
@@ -133,7 +142,7 @@ Adjunct Professor in the [Department of Computer Science](https://luddy.indianap
 
 **[Spring 2027](/teaching)**
 
-During Spring 2027, only the [AI Lab](https://ai-science-labs.org/) and the [Quantum AI Lab](https://quantum-computing-lab.org/) will meet weekly. I do not teach any registered classes during Spring 2027!
+During Spring 2027, only the [AI Lab](https://ai-science-labs.org/) and the [Quantum AI Lab](https://quantum-computing-lab.org/) meet weekly. See the specific websites for more details.
 
 
 **[Fall 2026](/teaching)**
@@ -146,28 +155,16 @@ During Spring 2027, only the [AI Lab](https://ai-science-labs.org/) and the [Qua
 
 [Indiana University]: https://www.indiana.edu/ "Indiana University"
 [IU]: https://www.indiana.edu/ "Indiana University"
-[Department of Linguistics]: https://linguistics.indiana.edu/about/faculty/cavar-damir.html "Indiana University Department of Linguistics"
 [Bloomington]: https://en.wikipedia.org/wiki/Bloomington,_Indiana "Bloomington, Indiana"
 [NLP-Lab]: https://ai-science-labs.org/ "AI & NLP Lab"
 [LING-L 614]: http://damir.cavar.me/l614/ "L 614 Alternative Syntax"
 [D. Cavar]: http://damir.cavar.me/ "Damir Cavar"
 [Damir Cavar]: http://damir.cavar.me/ "Damir Cavar"
-[B. Dickson]: https://www.linkedin.com/in/billy-dickson/ "Billy Dickson"
-[JSON-NLP]: https://github.com/dcavar/JSON-NLP "JSON-NLP"
-[Günther Jikeli]: https://news.iu.edu/iu-experts/profile/m/297/jikeli-gunther "Günther Jikeli"
 [Malgosia Cavar]: http://malgosia.cavar.me/ "Malgorzata E. Cavar"
 [Małgorzata E. Ćavar]: http://malgosia.cavar.me/ "Malgorzata E. Cavar"
 [Malgosia E. Cavar]: http://malgosia.cavar.me/ "Malgorzata E. Cavar"
 [Malgorzata E. Cavar]: http://malgosia.cavar.me/ "Malgorzata E. Cavar"
 [D. Cavar]: http://damir.cavar.me/ "Damir Cavar"
 [Damir Cavar]: http://damir.cavar.me/ "Damir Cavar"
-[B. Dickson]: https://www.linkedin.com/in/billy-dickson/ "Billy Dickson"
-[Billy Dickson]: https://www.linkedin.com/in/billy-dickson/ "Billy Dickson"
-[Guenther Jikeli]: https://news.iu.edu/iu-experts/profile/m/297/jikeli-gunther "Günther Jikeli"
-[Van Holthenrichs]: https://russian.indiana.edu/about/instructors/holthenrichs-van.html "Van Holthenrichs"
-[Vance Holthenrichs]: https://russian.indiana.edu/about/instructors/holthenrichs-van.html "Van Holthenrichs"
-[Ludovic V. Mompelat]: https://www.linkedin.com/in/ludovic-mompelat-8a1960b8/ "Ludovic V. Mompelat"
-[Ludovic Mompelat]: https://www.linkedin.com/in/ludovic-mompelat-8a1960b8/ "Ludovic V. Mompelat"
-[Lwin Moe]: http://lwinmoe.org/ "Lwin Moe"
 [Muhammad S. Abdo]: https://www.linkedin.com/in/muhsabrys/ "Muhammad S. Abdo"
 [Zoran Tiganj]: https://homes.luddy.indiana.edu/ztiganj/ "Zoran Tiganj"

@@ -3,6 +3,8 @@ title:  Java TreeProcessor tree parser and analyzer for treebank syntactic struc
 layout: post
 author: Damir Cavar
 date:   2018-08-05 01:25:00 -0400
+description: "Release of Java TreeProcessor for parsing and analyzing constituent parse trees, LFG c-structures, PCFG rules, scope, dominance, c-command, and precedence relations."
+keywords: "Java, TreeProcessor, Syntactic Parsing, PCFG, Treebank, LFG, Constituent Structure, Scope, C-Command, Natural Language Processing"
 permalink: 2018-08-05-Java_tree_parser_4_PCFG_scope
 categories: Research
 tags: Java Machine-Learning Natural-Language-Processing Syntax Treebank Tree Scope Parsing Dominance Hierarchy
