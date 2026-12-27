@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="keywords" content="Natural Language Processing, NLP, Artificial Intelligence, AI, Quantum Computing, Knowledge Graphs, Graph Neural Networks">
-    <meta name="description" content="Damir Cavar's Homepage">
-    <meta name="author" content="Damir Cavar">
+    <meta name="keywords" content="{% if page.keywords %}{{ page.keywords | join: ', ' | escape }}{% else %}Natural Language Processing, NLP, Artificial Intelligence, AI, Quantum Computing, Knowledge Graphs, Graph Neural Networks{% endif %}">
+    <meta name="description" content="{{ page.description | default: site.description | default: "Damir Cavar's Homepage" | escape }}">
+    <meta name="author" content="{{ page.author | default: site.author | default: 'Damir Cavar' | escape }}">
 
 {% seo %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
