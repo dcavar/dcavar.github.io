@@ -20,7 +20,7 @@ Directing the [AI Lab](https://ai-science-labs.org/) and the [Quantum AI Lab](ht
 - **office hours:** During Spring 2027 I'll be only available at the [AI Lab](https://ai-science-labs.org/) or the [Quantum AI Lab](https://quantum-computing-lab.org/) meetings (or by appointment). I am on a leave of absence during Spring 2027.
 
 
-2026:
+2026/2027:
 
 - *Faculty Innovation Ambassador (FIA)* - selected by the [Innovation and Commercialization Office](https://research.iu.edu/innovation-commercialization/index.html) ([ICO](https://research.iu.edu/innovation-commercialization/index.html)) of Indiana University as one of the inaugural Faculty Innovation Ambassadors (FIA).
 - *Quantum Research Network (QRN) Co-chair* - [Indiana University Quantum Research Network](https://research.iu.edu/research-networks/quantum/index.html)
